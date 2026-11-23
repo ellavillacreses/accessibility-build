@@ -25,42 +25,47 @@
 </header>
 
 <main>
-    <h2 class="text-center">Key Projects</h2>
+    <h2 class="text-center">Welcome to My Portfolio</h2>
     <p>Explore my design and developmental work. </p>
 
     <section class="card-container" aria-label="Projects">
         <article class="card">
             <div class="card-content">
                 <div>
-                    <h2>Example Project</h2>
-                    <p>This will be the explanation of the site I select. </p>
+                    <h2>About Me</h2>
+                    <p>Hi! I’m Ella, a senior at Arizona State University studying Graphic Information Technology with a focus in Front-End Web Development. I specialize in UI/UX design, combining creativity with a user-centered approach to craft seamless interactions.                        
+                        I look forward to connecting further! </p>
                 </div>
     
                 <div>
-                    <p>Tools used: VSCode, Figma, and Github.</p>
-                        <h3>Project Links</h3>
+                    <p>I have a passion for art and user design in all forms, which reflects in my work. I have primary experience in:</p>
+                        <p>HTML and CSS</p>
+                        <p>Responsive design</p>
+                        <p>Creating wireframes</p>
+                        <p>Graphic design principles</p>
+                        <p>Programs: Figma, Codepen, Github, Visual Studio Code, Javascript, Java, Python, Adobe Photoshop & Illustrator</p>
+                        <h3>Links</h3>
                         <ul class="project-links">
-                            <li><a href="example.html">View Project</a></li>
-                            <li><a href="githubexample.html">Access Github</a></li>
-                            <li><a href="figmaexample.html">Access Figma</a></li>
+                            <li><a href="githubexample.html">Access my Github</a></li>
+                            <li><a href="figmaexample.html">Access my Figma</a></li>
                         </ul>
                     </div>
                 </div>
         </article>
     
         <section id="form">
-            <h4>Contact</h4>
+            <h2>Contact</h2>
             <p>Have a question or are interested in working together? Feel free to reach out using the form below. I look forward to connecting with you! Required fields are marked with an asterisk (<span class="required">*</span>).</p>
             <form id="contactForm">
  
  
                 <label for="my-name">Full Name<span class="required">*</span></label>
-                <input type="text" name="my-name" id="my-na0me" required>
+                <input type="text" name="my-name" id="my-name" required>
                 <span id="nameError"></span>
  
  
                 <label for="my-phone">Phone<span class="required">*</span></label>
-                <input type="tel" name="my-phone" id="my-phone">
+                <input type="tel" name="my-phone" id="my-phone" required>
                 <span id="phoneError"></span>
  
  
@@ -69,9 +74,9 @@
                 <span id="emailError"></span>
                
             <fieldset>
-                <legend>Preferred Method of Contact</legend>
+                <legend>Preferred Method of Contact<span class="required">*</span></legend>
                
-                <input type="radio" name="contact-pref" id="pref-email" value="email" checked>
+                <input type="radio" name="contact-pref" id="pref-email" value="email" required>
                 <label for="pref-email">Email</label>
  
  
@@ -80,20 +85,12 @@
             </fieldset>
                
             <label for="my-comments">Message<span class="required">*</span></label>
-            <textarea name="my-comments" id="my-comments"></textarea>
+            <textarea name="my-comments" id="my-comments" required></textarea>
             <span id="commentsError"></span>
            
             <input type="submit" name="my-submit" id="my-submit" value="Submit Form">
        
-            </form>
- 
- 
-            <div id="myModal" class="modal">
-            <div class="modal-content">
-            <span class="close">&times;</span>
-            <p>Thank you for submitting your information! I will be in contact soon. </p>
-            </div>
-        </div>
+        </form>
     </section>
  
  
