@@ -15,7 +15,7 @@
         <nav aria-label="Main Navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">All Projects</a></li>
+                <li><a href="projects.html">Projects</a></li>
                 <li><a href="resume.html" aria-current="page">Resume</a></li>
             </ul>
         </nav>
@@ -24,15 +24,26 @@
     <main>
         <section class="resume-section">
             <h2>My Resume</h2>
+            <p>View and download below.</p>
 
-            <a href="https://docs.google.com/document/d/1OcX7b0ybapzm5N6qDj5RdhABQHcLzUkkaLt3nAljVDk/edit?usp=sharing"
-            class="resume-button">View My Resume</a>
+            <div class="resume-container">
+                <a href="https://docs.google.com/document/d/1OcX7b0ybapzm5N6qDj5RdhABQHcLzUkkaLt3nAljVDk/edit?usp=sharing"
+                class="resume-button">View Full Resume</a>
 
+                <img src="images/ResumeImage.jpg"
+                alt="Ella Villacreses' resume image"
+                width="600">
+            </div>
+        </section>
 
-        <img src="images/ResumeImage.jpg"
-        alt="Ella Villacreses' resume image"
-        width="600">
-
+        <section class="contact-footer">
+            <h2>Let's Get in Touch</h2>
+            <form class="contact-footer-form">
+                <label for="email">Enter Your Email</label>
+                <input id="email" name="email" type="email"
+                aria-label="Email address" required>
+                <button type="submit">Submit</button>
+            </form>
         </section>
     </main>
 

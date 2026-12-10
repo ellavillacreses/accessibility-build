@@ -30,7 +30,7 @@ License Version 1.1 - 26 February 2007 */
     --beige: #EBE6DA;
     --black: #000000;
     --lt-pink: #CCBAB5;
-    --dark-pink: #FC94AF;
+    --dark-brown: #3C2911;
     --off-white: #F3F2EE;
     --white: #FFFFFF;
       
@@ -42,7 +42,7 @@ License Version 1.1 - 26 February 2007 */
     /*Type Spacing*/
     --line-height: 1.5;
     --text-base: 1rem;
-    --text-medium: 1.25rem;
+    --text-medium: 1.15rem;
     --text-large: 1.75rem;
 
     /*Spacing*/
@@ -92,12 +92,14 @@ License Version 1.1 - 26 February 2007 */
   h2 {
     margin-block-start: var(--lg-padding);
     margin-block-end: var(--md-padding);
+    text-align: center;
   }
 
   p {
     font-size: var(--text-base);
     line-height: var(--line-height);
     margin-block-end: var(--md-padding);
+    text-align: center;
   }
 
   a {
@@ -127,29 +129,84 @@ License Version 1.1 - 26 February 2007 */
 
   @media (min-width: 768px) {
     .card-container {
-        grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, 1fr);
     }
   }
 
   @media (min-width: 1440px) {
     .card-container {
-        grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, 1fr);
     }
   }
 
-  header {
+  .about-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    width: 100%;
+    max-width: none;
+    margin-inline: auto;
+    padding: 40px;
+  }
+
+  .about-text {
+    padding: 20px;
+    min-width: 0;
+  }
+
+  .about-images img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .about-images {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .about-container {
+        grid-template-columns: 1.5fr 1fr;
+        align-items: start;
+    }
+  }
+
+  .site-header {
     background: var(--beige);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
     color: var(--black);
-    padding-block: var(--lg-padding);
-    padding-inline: var(--md-padding);
+    padding: 32px 60px;
+  }
+
+  .site-header h1 {
+    margin: 0;
+    font-size: var(--text-large);
+    text-align: left;
   }
   
   .site-header nav ul {
     list-style: none;
-    margin: 16px 0 0 0;
+    margin: 0;
+    padding: 0;
     display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 16px;
     color: var(--focus-color);
+  }
+
+  .site-header nav a {
+    text-decoration: none;
+    font-size: var(--text-medium);
   }
   
   main {
@@ -200,7 +257,7 @@ License Version 1.1 - 26 February 2007 */
     color: var(--black);
     display: grid;
     min-width: 0;
-    border: 1px solid var(--dark-pink);
+    border: 1px solid var(--dark-brown);
     border-radius: var(--small-radius);
     padding: var(--lg-padding);
     gap: var(--md-padding);
@@ -222,6 +279,10 @@ License Version 1.1 - 26 February 2007 */
     gap: var(--md-padding);
   }
 
+  .card-link {
+    text-decoration: none;
+  }
+
   @container (min-width: 30rem) {
     .card-content {
       grid-template-columns: 1fr 1fr;
@@ -236,22 +297,123 @@ License Version 1.1 - 26 February 2007 */
     gap: var(--md-padding);
   }
 
-  form {
-    border: 4px solid var(--dark-pink);
+  #contactForm {
+    max-width: 650px;
+    margin: 40px auto;
+    border: 1px solid var(--dark-brown);
     padding: var(--md-padding);
-    background: var(--lt-pink);
+    background: var(--beige);
+  }
+
+  #contactForm label {
+    display: block;
+    margin: 8px;
+    font-weight: bold;
+    color: var(--black);
+  }
+
+  #contactForm fieldset {
+    border: 1px solid var(--dark-brown);
+    border-radius: var(--big-radius);
+    padding: 20px;
+  }
+
+  #contactForm legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  #contactForm fieldset label {
+    display: inline;
+    font-weight: normal;
+  }
+
+  #contactForm input[type="text"],
+  #contactForm input[type="tel"],
+  #contactForm input[type="email"],
+  #contactForm textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+
+  #contactForm input[type="submit"] {
+    display: block;
+    width: 100%;
+    background: var(--dark-brown);
+    color: var(--beige);
+    font-weight: bold;
+    padding: var(--md-padding);
+    font-size: var(--text-base);
+  }
+
+  .contact-footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--beige);
+    margin-top: 40px;
+  }
+
+  .contact-footer-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: var(--md-padding);
+  }
+
+  .contact-footer-form input {
+    padding: 12px;
+    border: 1px solid var(--dark-brown);
+  }
+
+  .contact-footer-form button {
+    padding: var(--md-padding);
+    background: var(--dark-brown);
+    color: var(--beige);
+    border: none;
+    border-radius: var(--small-radius);
+  }
+
+  .contact-footer-form button:hover {
+    background-color: var(--focus-color);
+    color: var(--beige);
   }
 
   .site-header nav a[aria-current='page'] {
-    text-decoration: underline;
+    text-decoration: none;
     font-weight: bold;
+  }
+
+  .resume-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .resume-container img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .resume-button {
+    display: inline-block;
+    padding: 12px;
+    background-color: var(--focus-color);
+    color: var(--beige);
+    text-decoration: none;
+    border-radius: var(--medium-radius);
   }
   
   /*Component States*/
 
   .button:hover,
   button:hover {
-    background: var(--dark-pink);
+    background: var(--dark-brown);
     color: var(--black);
   }
 
@@ -293,7 +455,7 @@ License Version 1.1 - 26 February 2007 */
       --beige: #242424;
       --black: #F3F2EE;
       --lt-pink: #383033;
-      --dark-pink: #4A4A4A;
+      --dark-brown: #4A4A4A;
       --white: #2D2D2D; 
       --off-white: #1A1A1A;
       --focus-color: #FC94AF;

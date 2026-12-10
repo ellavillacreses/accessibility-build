@@ -17,27 +17,23 @@
 
     <nav aria-label="Main Navigation">
         <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">All Projects</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
             <li><a href="resume.html">Resume</a></li>
         </ul>
     </nav>
 </header>
 
 <main>
-    <h2 class="text-center">Welcome to My Portfolio</h2>
-    <p>Explore my design and developmental work. </p>
+    <h2>Welcome to My Portfolio</h2>
 
-    <section class="card-container" aria-label="Projects">
-        <article class="card">
-            <div class="card-content">
-                <div>
-                    <h2>About Me</h2>
-                    <p>Hi! I’m Ella, a senior at Arizona State University studying Graphic Information Technology with a focus in Front-End Web Development. I specialize in UI/UX design, combining creativity with a user-centered approach to craft seamless interactions.                        
+    <div class="about-container">
+
+        <section class="about-text">
+                    <h2>Hi! I'm Ella</h2>
+                    <p>I am a senior at Arizona State University studying Graphic Information Technology with a focus in Front-End Web Development. I specialize in UI/UX design, combining creativity with a user-centered approach to build seamless interactions.                        
                         I look forward to connecting further! </p>
-                </div>
-    
-                <div>
+
                     <p>I have a passion for art and user design in all forms, which reflects in my work. I have primary experience in:</p>
                         <p>HTML and CSS</p>
                         <p>Responsive design</p>
@@ -46,28 +42,32 @@
                         <p>Programs: Figma, Codepen, Github, Visual Studio Code, Javascript, Java, Python, Adobe Photoshop & Illustrator</p>
                         <h3>Links</h3>
                         <ul class="project-links">
-                            <li><a href="githubexample.html">Access my Github</a></li>
-                            <li><a href="figmaexample.html">Access my Figma</a></li>
+                            <li><a href="https://github.com/ellavillacreses">Access my Github</a></li>
+                            <li><a href="https://www.figma.com/@ellavilla">Access my Figma</a></li>
                         </ul>
-                    </div>
+                    </section>
+
+                <div class="about-images">
+                    <img src="images/HeadshotFinal.jpg"
+                    alt="Headshot of Ella in a blazer">
+
+                    <img src="images/IraAFulton.jpeg"
+                    alt="Photo of an Ira A Fulton Engineering building">
                 </div>
-        </article>
+            </div>
     
-        <section id="form">
+        <section id="form" class="contact-section">
             <h2>Contact</h2>
-            <p>Have a question or are interested in working together? Feel free to reach out using the form below. I look forward to connecting with you! Required fields are marked with an asterisk (<span class="required">*</span>).</p>
+            <p>Have a question or are interested in working together? Feel free to reach out using the form below. I look forward to connecting with you!</p>
+                <p>Required fields are marked with an asterisk (<span class="required">*</span>).</p>
             <form id="contactForm">
- 
- 
                 <label for="my-name">Full Name<span class="required">*</span></label>
                 <input type="text" name="my-name" id="my-name" required>
                 <span id="nameError"></span>
  
- 
                 <label for="my-phone">Phone<span class="required">*</span></label>
                 <input type="tel" name="my-phone" id="my-phone" required>
                 <span id="phoneError"></span>
- 
  
                 <label for="my-email">Email<span class="required">*</span></label>
                 <input type="email" name="my-email" id="my-email" required>
@@ -92,7 +92,6 @@
        
         </form>
     </section>
-</section>
 </main>
  
 <footer>
